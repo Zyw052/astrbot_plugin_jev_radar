@@ -1,3 +1,121 @@
+# ==== BEGIN base-safe (managed by ensure_project_git.sh, 禁止删除) ====
+# ---- 凭据 / 密钥 / 令牌：绝不入库 ----
+.env
+.env.*
+!.env.example
+*.env
+*.pem
+*.key
+*.crt
+*.cer
+*.p12
+*.pfx
+*.jks
+*.keystore
+id_rsa*
+id_ed25519*
+id_ecdsa*
+*credentials*
+*CREDENTIALS*
+*secret*
+*SECRET*
+*token*
+*TOKEN*
+*password*
+*passwd*
+.admin_pass
+.admin_credentials
+account.conf
+NODE_DELIVERY.txt
+
+# ---- 数据库与运行时持久化数据 ----
+*.db
+*.db-wal
+*.db-shm
+*.db.bak*
+*.sqlite
+*.sqlite3
+*.mv.db
+*.rdb
+data/
+!data/.gitkeep
+
+# ---- 日志（含错误日志、访问日志、轮转文件） ----
+*.log
+*.log.*
+logs/
+log/
+
+# ---- 缓存 / 构建产物 / 虚拟环境 ----
+__pycache__/
+*.py[cod]
+*.so
+*.so.*
+.venv/
+venv/
+env/
+ENV/
+node_modules/
+dist/
+build/
+*.egg-info/
+.cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# ---- 大体积模型 / 媒体 / 压缩包 ----
+models/
+*.onnx
+*.pt
+*.pth
+*.safetensors
+*.gguf
+*.mp4
+*.mkv
+*.iso
+*.tar
+*.tar.gz
+*.tgz
+*.zip
+*.7z
+
+# ---- 备份 / 快照 / 临时文件 ----
+_backups/
+backup/
+backups/
+*.bak
+*.bak.*
+*.bak-*
+*.orig
+*.rej
+*.tmp
+tmp/
+temp/
+*.swp
+*.swo
+
+# ---- 系统与编辑器 ----
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.iml
+
+# ---- 运行时 PID / socket / 锁 ----
+*.pid
+*.sock
+*.lock
+!package-lock.json
+!poetry.lock
+!uv.lock
+# ==== END base-safe ====
+
+# ==== 原有自定义规则（保留） ====
 # Python
 __pycache__/
 *.py[cod]
